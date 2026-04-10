@@ -1,0 +1,168 @@
+/*================================================================================
+	Item Name: Vuexy - Vuejs, HTML & Laravel Admin Dashboard Template
+	Version: 2.0
+	Author: PIXINVENT
+	Author URL: http://www.themeforest.net/user/pixinvent
+================================================================================
+
+NOTE:
+------
+PLACE HERE YOUR OWN SCSS CODES AND IF NEEDED, OVERRIDE THE STYLES FROM THE OTHER STYLESHEETS.
+WE WILL RELEASE FUTURE UPDATES SO IN ORDER TO NOT OVERWRITE YOUR STYLES IT'S BETTER LIKE THIS.  */
+
+    @import url('https://fonts.googleapis.com/css2?family=Rajdhani:wght@300;400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.player_details {
+    background: url('/assets/bg.jpg') no-repeat center / cover;
+    /* min-height: 100vh; */
+    width: 100%;
+    padding: 40px 0px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Rajdhani', sans-serif;
+    overflow-x: hidden;
+}
+
+.player_img_card {
+    height: 100%;
+    position: relative;
+    overflow: hidden;
+}
+
+.player_img_card img {
+    border-radius: 10px 10px 0px 0px;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.player_img_card span {
+    backdrop-filter: blur(5px);
+    background-color: #ebebeb23;
+    width: 100%;
+    min-height: clamp(60px, 14vw, 110px);
+    color: #fff;
+    font-size: clamp(25px, 2vw, 26px);
+    font-style: oblique;
+    letter-spacing: 1px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-weight: 700;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    border-radius: 10px 10px 0px 0px;
+    line-height: clamp(25px, 1.2vw , 65px);
+    padding-top: 10px;
+}
+.player_img_card span small {
+    font-size: clamp(14px, 1.5vw, 20px);
+    display: block;
+    text-align: center;
+    margin-top: 10px;
+    letter-spacing: normal;
+}
+
+.player_dd {
+    width: 100%;
+    /* background: url(/images/match_bg.jpg) no-repeat center / cover; */
+    border-radius: 10px;
+    padding: clamp(10px, 3%, 20px);
+    position: relative;
+    z-index: 0;
+    overflow: hidden;
+}
+
+.player_dd::before {
+    content: '';
+    background-color: #0000007d;
+    width: 100%;
+    height: 100%;
+    backdrop-filter: blur(5px);
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: -1;
+}
+
+.player_dd table {
+    width: 100%;
+}
+
+
+.player_dd thead tr th {
+    backdrop-filter: blur(5px);
+    background-color: #ebebeb23;
+    text-align: center;
+    padding: 8px;
+    font-weight: 700;
+    color: #000;
+    text-transform: uppercase;
+    color: #fff;
+    font-size: clamp(22px, 3.3vw, 70px);
+    font-style: oblique;
+    letter-spacing: -0.2vw;
+}
+
+.player_dd thead tr th:first-child,
+.player_dd tbody tr td:first-child {
+    border-radius: 10px 0px 0px 10px;
+}
+
+.player_dd thead tr th:last-child,
+.player_dd tbody tr td:last-child {
+    border-radius: 0px 10px 10px 0px;
+}
+
+.player_dd td {
+    text-align: center;
+    padding: clamp(4px, 1.5%, 8px);
+    font-weight: 700;
+    text-transform: uppercase;
+    color: #fff;
+    font-size: clamp(16px, 1.3vw, 25px);
+}
+
+/* .player_dd tbody tr:nth-child(even) td {
+    background-color: #656565;
+    color: #000;
+} */
+
+.player_dd td strong {
+    color: #f3f7a9;
+    font-weight: 700;
+    font-size: clamp(18px, 1.4vw, 28px);
+}
+
+.player_dd td span {
+    backdrop-filter: blur(5px);
+    background-color: #ebebeb23;
+    padding: 0 10px;
+    border-radius: 5px;
+    color: #fff;
+}
+
+.table_btn {
+    border-radius: 10px;
+    border: none;
+    padding: 8px 25px;
+    color: #fff;
+    backdrop-filter: blur(5px);
+    background-color: #ebebeb23;
+    font-weight: 700;
+    cursor: auto !important;
+    min-width: 70%;
+    font-size: clamp(20px, 1.9vw, 40px);
+    font-style: italic;
+    letter-spacing: -0.15vw;
+}
